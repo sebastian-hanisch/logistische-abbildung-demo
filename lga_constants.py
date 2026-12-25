@@ -29,7 +29,7 @@ DIAGRAM_X0 = 0.3
 # ---- Experiment 3: Feigenbaum-Tabelle ----------------------------------------------------------------------------------------------------
 SUPER_KMAX = 10                      # R_0 bis R_10, δ_1 bis δ_9
 SUPER_DIGITS = 70                    # Stellen der Decimal-Rechnung
-FEIGENBAUM_LITERATUR = "4,6692016"   # aus dem Gedächtnis [G], nicht aus einer gelesenen Quelle
+FEIGENBAUM_LITERATUR = "4,669"       # Lyubich, Notices AMS 47 (2000): δ = 4,669…
 
 # ---- Experiment 4: Fenster -------------------------------------------------------------------------------------------------------------
 E4_R_MIN, E4_R_MAX, DEFAULT_E4_R = 3.80, 3.86, 3.83

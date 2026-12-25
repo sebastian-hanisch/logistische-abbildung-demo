@@ -46,7 +46,7 @@ def test_claim_superstable_parameters_and_ratios():
     delta = A.feigenbaum_ratios(R)
     assert delta == pytest.approx([4.7089430, 4.6807710, 4.6629596, 4.6684039, 4.6689537, 4.6691572, 4.6691910, 4.6691995, 4.6692011], abs=5e-7)
     assert delta[-1] == pytest.approx(4.6692011, abs=5e-8)
-    assert abs(delta[-1] - 4.6692016) == pytest.approx(5e-7, abs=1e-7)       # Literaturwert nach dem Gedächtnis (nicht geprüft), hier nur die Abweichung davon
+    assert int(delta[-1] * 1000) == 4669                                     # Lyubich (2000): δ = 4,669…
 
 
 def test_claim_r1_is_1_plus_sqrt_5_to_sixty_digits():

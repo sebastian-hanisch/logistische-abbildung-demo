@@ -235,7 +235,7 @@ st.markdown(
 | Annahme | Was passiert, wenn sie verletzt ist | Wer setzt an |
 |---|---|---|
 | **Die Periode wird aus einer endlichen Bahn gemessen** | Nahe einem Verdopplungspunkt konvergiert die Bahn nur algebraisch langsam (r = 3,00019: nach 12000 Einschwingschritten bei 200 Zufallsstarts keine Periode, nach 200000 bei allen 200); die Periodensuche meldet dann „keine“. | – |
-| **Ein Attraktor je r** | Gemessen für die logistische Abbildung an 1000 r-Werten (je 200 Zufallsstarts): 999 einheitlich eingestuft, 1 uneinheitlich (langsam); mindestens zwei der als aperiodisch eingestuften Werte (r = 3,4494 und 3,54409) sind nur nahe einem Verdopplungspunkt noch nicht eingeschwungen. Das ist eine Messaussage für dieses Raster, kein Beweis; der Satz von Singer (nach dem Gedächtnis) ist nicht gelesen. | – |
+| **Ein Attraktor je r** | Gemessen für die logistische Abbildung an 1000 r-Werten (je 200 Zufallsstarts): 999 einheitlich eingestuft, 1 uneinheitlich (langsam); mindestens zwei der als aperiodisch eingestuften Werte (r = 3,4494 und 3,54409) sind nur nahe einem Verdopplungspunkt noch nicht eingeschwungen. Das ist eine Messaussage für dieses Raster, kein Beweis. Für reguläre r (mit anziehendem Zyklus) läuft nach der Literatur fast jeder Start zu diesem Zyklus (Lyubich 2000, siehe Formeln); das deckt nicht alle r ab. | – |
 | **Die kubische Abbildung ist die „zweite Abbildung“** | Sie ist vom Autor gewählt; dass die logistische Abbildung eine, die kubische zwei kritische Stellen hat, ist eine Deutung, nicht gemessen. Die Einzugsgebiete sind nur für a < 3 geprüft. | – |
 | **Chaos wird nicht gemessen** | Dieses Stück zeigt, wo es beginnt und dass Fenster darin liegen; den Lyapunov-Exponenten und den Vorhersagehorizont misst [lyapunov-chaos-demo](https://github.com/sebastian-hanisch/lyapunov-chaos-demo). Warum eine Gleitkomma-Bahn immer periodisch wird: [gleitkomma-chaos-demo](https://github.com/sebastian-hanisch/gleitkomma-chaos-demo). | lyapunov-chaos-demo |
 """
@@ -281,7 +281,7 @@ $$x = 2\sqrt{a/3}\,\cos\!\Big(\frac{\arccos(-y/c) + 2\pi j}{3}\Big), \quad j = 0
 
 und eines sonst. Die Grenze der Einzugsgebiete besteht aus den Urbildern von 0.
 
-**Literatur.** Der Wert der Feigenbaum-Konstante 4,6692016 und der Satz von Singer (höchstens ein anziehender Zyklus bei negativer Schwarz-Ableitung) stehen hier nach dem Gedächtnis und sind nicht anhand der Quellen geprüft; die Tests prüfen sie nicht.
+**Literatur.** M. Lyubich, „The Quadratic Family as a Qualitatively Solvable Model of Chaos“, Notices of the AMS 47 (2000), Nr. 9, S. 1042–1052 ([Autorenfassung](https://www.math.stonybrook.edu/~mlyubich/papers/Notices.pdf)), behandelt die zu dieser Regel konjugierte Familie $x^2 + c$: Die Verdopplungspunkte nähern sich ihrem Grenzwert mit der Rate $\delta = 4{,}669\ldots$, und bei regulären Parametern (mit anziehendem Zyklus) läuft fast jeder Start zu diesem Zyklus (Guckenheimer 1979, dort zitiert).
         """
     )
 

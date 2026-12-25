@@ -65,8 +65,8 @@ def test_feigenbaum_verdict_names_first_four_ratios_last_and_deviation():
     t = E.FeigenbaumTable(["2"] * 11, [4.7089, 4.6808, 4.6630, 4.6684, 4.66895, 4.66916, 4.669191, 4.6691995, 4.6692011])
     kind, text = E.verdict_feigenbaum(t)
     assert kind == "info"
-    assert "(4,7089, 4,6808, 4,6630, 4,6684)" in text and "δ_9 = 4,6692011" in text and "Tabelle bis k = 9" in text and "Gedächtnis" in text
-    assert "5,0·10⁻⁷" in text                                                  # |4,6692011 − 4,6692016| = 5·10⁻⁷
+    assert "(4,7089, 4,6808, 4,6630, 4,6684)" in text and "δ_9 = 4,6692011" in text and "Tabelle bis k = 9" in text
+    assert "Lyubich (2000)" in text and "δ = 4,669…" in text
 
 
 # ---------------------------------------------------------------- Experiment 4

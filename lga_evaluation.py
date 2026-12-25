@@ -133,8 +133,7 @@ def verdict_feigenbaum(t: FeigenbaumTable) -> tuple[str, str]:
     k = len(d)
     first = ", ".join(de(v, 4) for v in d[:4])
     return "info", (f"Die Verhältnisse δ_k = (R_k − R_(k−1))/(R_(k+1) − R_k) schwanken zuerst ({first}) und stabilisieren sich: δ_{k} = {de(d[-1], 7)}. "
-                    f"Das ist eine Tabelle bis k = {k}, kein Beweis des Grenzwerts. Der Literaturwert {C.FEIGENBAUM_LITERATUR} stammt aus dem Gedächtnis, nicht aus einer gelesenen Quelle; "
-                    f"die Abweichung von δ_{k} beträgt {de(abs(d[-1] - 4.6692016) * 1e7, 1)}·10⁻⁷.")
+                    f"Das ist eine Tabelle bis k = {k}, kein Beweis des Grenzwerts. Zum Vergleich: Lyubich (2000) nennt für die Verdopplungspunkte die Rate δ = {C.FEIGENBAUM_LITERATUR}….")
 
 
 # ============================================================ Experiment 4 =================================================================
@@ -216,5 +215,5 @@ def verdict_boundary(b: BoundaryAnalysis) -> tuple[str, str]:
     growth = ("das sind genau 2·Tiefe + 1 Punkte, also lineares und kein exponentielles Wachstum" if linear
               else "die Zahlen folgen hier nicht der Regel 2·Tiefe + 1")
     return "info", (f"Die Grenze der Einzugsgebiete besteht aus den Urbildern von 0: {counts}; {growth}. Sie ist bei diesen Tiefen eine endliche Punktmenge, kein Fraktal. "
-                    f"Im Fenster ohne die 2 % am Rand liegen {b.in_window} Grenzpunkte; der Unsicherheitsanteil f(ε) steigt dort linear mit ε "
+                    f"Im Fenster ohne einen Randstreifen der Breite 0,02 je Seite liegen {b.in_window} Grenzpunkte; der Unsicherheitsanteil f(ε) steigt dort linear mit ε "
                     f"(Steigung von log f gegen log ε: {de(b.slope, 3)}). Die Grenzpunkte häufen sich an den Rändern ±√(a + 1) (dem instabilen 2-Zyklus), die das Fenster auslässt.")
